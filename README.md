@@ -1,4 +1,5 @@
 # lag-finder
+![Uploading image.png…]()
 
 a fivem resource for finding what's causing server hitches. it records server activity during freezes and reports the resource, file and line causing the issue.
 
