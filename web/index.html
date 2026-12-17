@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>lag-finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="app" hidden>
+
+        <header>
+            <h1 id="state"></h1>
+            <p id="sub"></p>
+
+            <button id="scan">Check now</button>
+
+            <button id="close" aria-label="Close">
+                <svg viewBox="0 0 16 16"><path d="M3.5 3.5l9 9m0-9l-9 9"/></svg>
+            </button>
+        </header>
+
+        <section id="strip">
+            <div id="stripbar">
+                <div id="legend">
+                    <i class="freezes"></i> <span>Freezes</span>
+                    <i class="fps"></i> <span>FPS</span>
+                    <i class="online"></i> <span>Players</span>
+                </div>
+
+                <div id="range">
+                    <button data-h="1">1 hour</button>
+                    <button data-h="6">6 hours</button>
+                    <button data-h="24">24 hours</button>
+                </div>
+            </div>
+
+            <canvas id="trace"></canvas>
+            <div id="tip" hidden></div>
+        </section>
+
+        <nav id="tabs">
+            <button data-tab="problems">Problems</button>
+            <button data-tab="scripts">Scripts</button>
+            <button data-tab="events">Events</button>
+            <button data-tab="entities">Entities</button>
+            <button data-tab="players">Players</button>
+            <button data-tab="changes">Restarts</button>
+
+            <input id="search" placeholder="Search" spellcheck="false">
+        </nav>
+
+        <main id="view"></main>
+
+        <div id="toast" role="status"></div>
+
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
