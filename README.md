@@ -1,5 +1,6 @@
 # lag-finder
-![Uploading image.png…]()
+<img width="1188" height="798" alt="image" src="https://github.com/user-attachments/assets/a5308dae-cb6b-4de4-a74b-0821b053fd35" />
+
 
 a fivem resource for finding what's causing server hitches. it records server activity during freezes and reports the resource, file and line causing the issue.
 
